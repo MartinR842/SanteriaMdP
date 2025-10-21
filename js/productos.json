@@ -1,0 +1,433 @@
+[
+
+{
+    "id":"Fuente de Agua",
+    "titulo":"Fuente de Agua Aljibe",
+    "imagen":"Imagenes/FuenteAguaAljibe.jpeg",
+    "categoria":{
+        "nombre":"Fuente de Agua Aljibe",
+        "id":"fuentes"
+    },
+    "precio":25000
+},
+
+{
+    "id":"Fuente de Agua",
+    "titulo":"Fuente de Agua Angel",
+    "imagen":"Imagenes/FuenteAguaAngel.jpeg",
+    "categoria":{
+        "nombre":"Fuente de Agua Angel",
+        "id":"fuentes"
+    },
+    "precio":30000
+},
+
+{
+    "id":"Fuente de Agua",
+    "titulo":"Fuente de Agua Grande",
+    "imagen":"Imagenes/FuenteAguaGrande.jpeg",
+    "categoria":{
+        "nombre":"Fuente de Agua Grande",
+        "id":"fuentes"
+    },
+    "precio":50000
+},
+
+{
+    "id":"Fuente de Agua",
+    "titulo":"Fuente de Agua Mediana",
+    "imagen":"Imagenes/FuenteAguaMediana.jpeg",
+    "categoria":{
+        "nombre":"Fuente de Agua Mediana",
+        "id":"fuentes"
+    },
+    "precio":40000
+},
+
+{
+    "id":"Fuente de Agua",
+    "titulo":"Fuente de Agua Pequeña",
+    "imagen":"Imagenes/FuenteAguaPequeña.jpeg",
+    "categoria":{
+        "nombre":"Fuente de Agua Pequeña",
+        "id":"fuentes"
+    },
+    "precio":30000
+},
+
+
+
+{
+    "id":"Imagen Resina",
+    "titulo":"Medalla Milagrosa",
+    "imagen":"Imagenes/ImagResinaMedallaMilagrosa.jpeg",
+    "categoria":{
+        "nombre":"Imagen Medalla Milagrosa",
+        "id":"imagenes"
+    },
+    "precio":12000
+},
+
+{
+    "id":"Imagen Resina",
+    "titulo":"Santa Lucia",
+    "imagen":"Imagenes/ImagResinaSantaLucia.jpg",
+    "categoria":{
+        "nombre":"Imagen Medalla Santa Lucia",
+        "id":"imagenes"
+    },
+    "precio":12000
+},
+
+{
+    "id":"Imagen Yeso",
+    "titulo":"Tres Budas Oro y Blanco",
+    "imagen":"Imagenes/ImagYesoTresBudasOroyBlanco.jpeg",
+    "categoria":{
+        "nombre":"Imagene tres Budas Oro y Blanco",
+        "id":"imagenes"
+    },
+    "precio":15000
+},
+
+
+{
+    "id":"Imagen Yeso",
+    "titulo":"Elefante color Marfil",
+    "imagen":"Imagenes/ImagYesoElefanteBlanco.jpeg",
+    "categoria":{
+        "nombre":"Elefante color Marfil",
+        "id":"imagenes"
+    },
+    "precio":1500
+},
+
+{
+    "id":"Imagen Yeso",
+    "titulo":"Elefante Dorado",
+    "imagen":"Imagenes/ImagYesoElefanteDorado.jpeg",
+    "categoria":{
+        "nombre":"Imagenes tres Budas Oro y Blanco",
+        "id":"imagenes"
+    },
+    "precio":15000
+},
+
+
+{
+    "id":"Imagen Yeso",
+    "titulo":"Paloma de la Paz",
+    "imagen":"Imagenes/ImagYesoPaloma.jpeg",
+    "categoria":{
+        "nombre":"Paloma de la Paz",
+        "id":"imagenes"
+    },
+    "precio":7000
+},
+
+{
+    "id":"Imagen Yeso",
+    "titulo":"Tres Budas Cobre",
+    "imagen":"Imagenes/ImagYesoTresBudasCobre.jpeg",
+    "categoria":{
+        "nombre":"Imagenes tres Budas cobre",
+        "id":"imagenes"
+    },
+    "precio":15000
+},
+
+{
+    "id":"Imagen Yeso",
+    "titulo":"Tres Elefantes Plata",
+    "imagen":"Imagenes/ImagYesoTresElefantesPlata.jpeg",
+    "categoria":{
+        "nombre":"Tres Elefantes Plata",
+        "id":"imagenes"
+    },
+    "precio":14000
+},
+
+
+
+{
+    "id":"Lamparas de Sal",
+    "titulo":"Buda",
+    "imagen":"Imagenes/LamparaSalBudaManoFatima.jpeg",
+    "categoria":{
+        "nombre":"Lampara de Sal Buda y Mano de Fatima",
+        "id":"lamparasDeSal"
+    },
+    "precio":30000
+},
+
+{
+    "id":"Lamparas de Sal",
+    "titulo":"Piedra de Sal",
+    "imagen":"Imagenes/LamparaSaldePiedra.jpeg",
+    "categoria":{
+        "nombre":"Lampara de Sal de Piedra",
+        "id":"lamparasDeSal"
+    },
+    "precio":45000
+},
+
+{    "id":"Lamparas de Sal",
+    "titulo":"Elefante",
+    "imagen":"Imagenes/LamparaSalElefanteCeleste.jpeg",
+    "categoria":{
+        "nombre":"Lampara de Sal Elefante",
+        "id":"lamparasDeSal"
+    },
+    "precio":35000
+},
+
+
+
+{
+    "id":"Piedra",
+    "titulo":"Amatista",
+    "imagen":"Imagenes/PiedrasAmatista.jpeg",
+    "categoria":{
+        "nombre":"Amatista",
+        "id":"piedras"
+    },
+    "precio":4800
+},
+
+{
+    "id":"Piedra",
+    "titulo":"Citrino",
+    "imagen":"Imagenes/PiedrasCitrino.jpeg",
+    "categoria":{
+        "nombre":"Citrino",
+        "id":"piedras"
+    },
+    "precio":4800
+},
+
+{
+    "id":"Piedra",
+    "titulo":"Cuarzo",
+    "imagen":"Imagenes/PiedrasCuarzo.jpeg",
+    "categoria":{
+        "nombre":"Cuarzo",
+        "id":"piedras"
+    },
+    "precio":7000
+},
+
+{
+    "id":"Piedra",
+    "titulo":"Cuarzo Rosa",
+    "imagen":"Imagenes/PiedrasCuarzoRosa.jpeg",
+    "categoria":{
+        "nombre":"Cuarzo Rosa",
+        "id":"piedras"
+    },
+    "precio":5000
+},
+
+{
+    "id":"Piedra",
+    "titulo":"Turmalina Negra",
+    "imagen":"Imagenes/PiedrasTurmalinaNegra.jpeg",
+    "categoria":{
+        "nombre":"Turmalina Negra",
+        "id":"piedras"
+    },
+    "precio":4800
+},
+
+
+
+{
+    "id":"Pastillas",
+    "titulo":"Sda.Madre",
+    "imagen":"Imagenes/Pastillas.jpeg",
+    "categoria":{
+        "nombre":"Pastillas Defumacion Sagrada Madre",
+        "id":"pastillas"
+    },
+    "precio":3500
+},
+
+
+{
+    "id":"sahumerio",
+    "titulo":"7 Arcangeles",
+    "imagen":"Imagenes/Sahum7Arcangeles.jpeg",
+    "categoria":{
+        "nombre":"Sahumerios 7 Arcangeles",
+        "id":"sahumerios"
+    },
+    "precio":2500
+},
+
+{
+    "id":"sahumerio",
+    "titulo":"7 Chakras",
+    "imagen":"Imagenes/Sahum7Chakras.jpeg",
+    "categoria":{
+        "nombre":"Sahumerios 7 Chakras",
+        "id":"sahumerios"
+    },
+    "precio":2500
+},
+
+{
+    "id":"sahumerio",
+    "titulo":"Iluminarte",
+    "imagen":"Imagenes/SahumIluminarte.jpeg",
+    "categoria":{
+        "nombre":"Sahumerios Iluminarte",
+        "id":"sahumerios"
+    },
+    "precio":1000
+},
+
+{
+    "id":"sahumerio",
+    "titulo":"Sagda Madre linea Hiervas",
+    "imagen":"Imagenes/SahumSdaLineaHiervas.jpeg",
+    "categoria":{
+        "nombre":"Sahumerios Sagrada Madre linea Hiervas",
+        "id":"sahumerios"
+    },
+    "precio":2800
+},
+
+{
+    "id":"sahumerio",
+    "titulo":"Sagrada Madre linea Yagra",
+    "imagen":"Imagenes/SahunSdaLineaYagra.jpeg",
+    "categoria":{
+        "nombre":"Sahumerios Sagrada Madre linea Yagra",
+        "id":"sahumerios"
+    },
+    "precio":2800
+},
+
+
+
+{
+    "id":"Vela de Forma",
+    "titulo":"Vela Choclo",
+    "imagen":"Imagenes/VeladeFormaChoclo.jpeg",
+    "categoria":{
+        "nombre":"Vela de forma Choclo",
+        "id":"velas"
+    },
+    "precio":2000
+},
+
+{
+    "id":"Vela de Forma",
+    "titulo":"Vela Corazon",
+    "imagen":"Imagenes/VeladeFormaCorazon.jpeg",
+    "categoria":{
+        "nombre":"Vela de forma Corazon",
+        "id":"velas"
+    },
+    "precio":2200
+},
+
+{
+    "id":"Vela de Forma",
+    "titulo":"Vela Pareja",
+    "imagen":"Imagenes/VeladeFormaPareja.jpeg",
+    "categoria":{
+        "nombre":"Vela de forma Pareja",
+        "id":"velas"
+    },
+    "precio":2000
+},
+
+{
+    "id":"Vela de Forma",
+    "titulo":"Vela Tijera",
+    "imagen":"Imagenes/VeladeFormaTijera.jpeg",
+    "categoria":{
+        "nombre":"Vela de forma Tijera",
+        "id":"velas"
+    },
+    "precio":2000
+},
+
+{
+    "id":"Velas",
+    "titulo":"Vela cortas Iluminarte por 12",
+    "imagen":"Imagenes/VelasCortasIluminarteX12.jpeg",
+    "categoria":{
+        "nombre":"Vela cortas Iluminarte x 12",
+        "id":"velas"
+    },
+    "precio":3500
+},
+
+{
+    "id":"Velas",
+    "titulo":"Vela Largas Iluminarte colores",
+    "imagen":"Imagenes/VelasLargas.jpeg",
+    "categoria":{
+        "nombre":"Vela Largas Iluminarte",
+        "id":"velas"
+    },
+    "precio":500
+},
+
+{
+    "id":"Velon",
+    "titulo":"Velon Iluminarte Perfumado 1 dia x 3",
+    "imagen":"Imagenes/Velon1DiaPerfumadoX3.jpeg",
+    "categoria":{
+        "nombre":"Velon Iluminarte Perfumado 1 dia x 3",
+        "id":"velas"
+    },
+    "precio":2800
+},
+
+{
+    "id":"Velon",
+    "titulo":"Velon Iluminarte 7 dias Oro Plata",
+    "imagen":"Imagenes/Velon3DiasIliminarteDoradoPlateado.jpeg",
+    "categoria":{
+        "nombre":" Velon Iluminarte 7 dias Oro Plata",
+        "id":"velas"
+    },
+    "precio":12000
+},
+
+{
+    "id":"Velon",
+    "titulo":"Velon Iluminarte 3 Dias 7 Arcangeles",
+    "imagen":"Imagenes/Velon7Dias7Arcangeles.jpeg",
+    "categoria":{
+        "nombre":"Velon Iluminarte 3 Dias 7 Arcangeles",
+        "id":"velas"
+    },
+    "precio":13000
+},
+
+{
+    "id":"Velon",
+    "titulo":"Velon Iluminarte 7 Dias 7 Chakras",
+    "imagen":"Imagenes/Velon7Dias7Chakras.jpeg",
+    "categoria":{
+        "nombre":"Velon Iluminarte 7 Dias 7 Chakras",
+        "id":"velas"
+    },
+    "precio":13000
+},
+
+{
+    "id":"Velon",
+    "titulo":"Velon Iluminarte 7 dias Oro Plata",
+    "imagen":"Imagenes/Velon7DiasIluminarteDoradoPlateado.jpeg",
+    "categoria":{
+        "nombre":" Velon Iluminarte 7 dias Oro Plata",
+        "id":"velas"
+    },
+    "precio":12000
+}
+
+]
